@@ -1,0 +1,108 @@
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.tagline {
+  margin: 0.25rem 0 0;
+  color: var(--ink-quiet);
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin: 0 0 0.5rem;
+}
+
+.drop-zone {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border: 2px dashed var(--border);
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+button {
+  font: inherit;
+  font-weight: 600;
+  padding: 0.6rem 1.1rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.consent {
+  font-weight: 600;
+}
+
+.teaser {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.privacy-note,
+.hint,
+.empty-state,
+.teaser {
+  color: var(--ink-quiet);
+  font-size: 0.95rem;
+}
+
+.status {
+  min-height: 1.5em;
+  margin: 1rem 0;
+}
+
+.stack-preview {
+  position: relative;
+  height: 220px;
+  margin: 1rem 0;
+}
+
+/* A first pass at the "pile": each face overlaps the one before it,
+   largest first, so the stack reads left to right. */
+.stack-face {
+  position: absolute;
+  top: calc(var(--i) * 12px);
+  left: calc(var(--i) * 18%);
+  width: calc(200px - var(--i) * 18px);
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 3px solid var(--panel);
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.2);
+}
+
+.face-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.face-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.face-list button {
+  background: transparent;
+  color: var(--accent);
+  padding: 0.25rem 0.5rem;
+}
