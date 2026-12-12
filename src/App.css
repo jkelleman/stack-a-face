@@ -77,8 +77,12 @@ button:disabled {
 .stack-face {
   position: absolute;
   top: calc(var(--i) * 12px);
-  left: calc(var(--i) * 18%);
-  width: calc(200px - var(--i) * 18px);
+  /* The first face is the biggest: 200px, or half the preview on small
+     screens. Later faces shrink a little each and spread across the
+     space left over, so the last one always ends inside the preview. */
+  --base: min(200px, 50%);
+  left: calc(var(--i) * (100% - var(--base)) / max(var(--count) - 1, 1));
+  width: calc(var(--base) * (1 - var(--i) * 0.09));
   aspect-ratio: 1;
   object-fit: cover;
   border-radius: 12px;
@@ -101,7 +105,13 @@ button:disabled {
   border-bottom: 1px solid var(--border);
 }
 
+.face-list li span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
 .face-list button {
+  flex-shrink: 0;
   background: transparent;
   color: var(--accent);
   padding: 0.25rem 0.5rem;

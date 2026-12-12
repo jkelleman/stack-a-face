@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Stack-a-Face</title>
+  <desc id="banner-desc">Four cartoon faces, three round blobs and a dog, pop in one after another, all squinting with suspicion. Text reads: One face is a reaction. Six faces is a movement.</desc>
+  <style>
+    .title { font-family: 'Archivo Black', 'Arial Black', Impact, 'Helvetica Neue', sans-serif; font-weight: 900; }
+    .body { font-family: 'DM Sans', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; }
+    .face { transform-box: fill-box; transform-origin: center; }
+    .f1 { animation: pop1 6s infinite; }
+    .f2 { animation: pop2 6s infinite; }
+    .f3 { animation: pop3 6s infinite; }
+    .f4 { animation: pop4 6s infinite; }
+    .huh { transform-box: fill-box; transform-origin: center; animation: huh 6s infinite; }
+    .burst { transform-box: fill-box; transform-origin: center; animation: spin 24s linear infinite; }
+    @keyframes pop1 { 0% { transform: scale(0); } 4% { transform: scale(1.12); } 7%, 88% { transform: scale(1); } 94%, 100% { transform: scale(0); } }
+    @keyframes pop2 { 0%, 12% { transform: scale(0); } 16% { transform: scale(1.12); } 19%, 88% { transform: scale(1); } 94%, 100% { transform: scale(0); } }
+    @keyframes pop3 { 0%, 24% { transform: scale(0); } 28% { transform: scale(1.12); } 31%, 88% { transform: scale(1); } 94%, 100% { transform: scale(0); } }
+    @keyframes pop4 { 0%, 36% { transform: scale(0) rotate(0deg); } 40% { transform: scale(1.15) rotate(0deg); } 43% { transform: scale(1) rotate(0deg); } 52% { transform: scale(1) rotate(-6deg); } 55% { transform: scale(1) rotate(6deg); } 58%, 88% { transform: scale(1) rotate(0deg); } 94%, 100% { transform: scale(0) rotate(0deg); } }
+    @keyframes huh { 0%, 46% { transform: scale(0); } 50% { transform: scale(1.2); } 53%, 88% { transform: scale(1); } 94%, 100% { transform: scale(0); } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      .f1, .f2, .f3, .f4, .huh, .burst { animation: none; }
+    }
+  </style>
+
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="3" fill="#F2B705" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="400" fill="#FFD23F"/>
+  <rect width="1280" height="400" fill="url(#dots)"/>
+
+  <!-- Title and tagline -->
+  <text class="title" x="66" y="146" font-size="70" fill="#FF5D73">STACK-A-FACE</text>
+  <text class="title" x="60" y="140" font-size="70" fill="#1F1F1F">STACK-A-FACE</text>
+  <text class="body" x="62" y="214" font-size="32" fill="#1F1F1F">One face is a reaction.</text>
+  <text class="body" x="62" y="256" font-size="32" fill="#1F1F1F">Six faces is a movement.</text>
+  <rect x="60" y="296" width="330" height="50" rx="25" fill="#1F1F1F"/>
+  <text class="body" x="225" y="329" font-size="22" fill="#FFD23F" text-anchor="middle">squish · stack · send it</text>
+
+  <!-- Comic burst behind the faces -->
+  <polygon class="burst" fill="#FFF3C4" stroke="#1F1F1F" stroke-width="5" stroke-linejoin="round"
+    points="1010,20 1043,95 1118,55 1105,135 1190,130 1140,195 1215,240 1130,262 1165,340 1085,315 1060,392 1010,330 960,392 935,315 855,340 890,262 805,240 880,195 830,130 915,135 902,55 977,95"/>
+
+  <g stroke="#1F1F1F" stroke-width="7" stroke-linecap="round">
+    <!-- Face 1: big orange blob -->
+    <g class="face f1">
+      <circle cx="860" cy="200" r="128" fill="#FF8C42"/>
+      <line x1="800" y1="172" x2="846" y2="178"/>
+      <line x1="874" y1="178" x2="920" y2="172"/>
+      <line x1="806" y1="190" x2="842" y2="190"/>
+      <line x1="878" y1="190" x2="914" y2="190"/>
+      <line x1="834" y1="252" x2="892" y2="246"/>
+    </g>
+
+    <!-- Face 2: blue blob -->
+    <g class="face f2">
+      <circle cx="1018" cy="222" r="104" fill="#5BC0EB"/>
+      <line x1="970" y1="198" x2="1006" y2="203"/>
+      <line x1="1030" y1="203" x2="1066" y2="198"/>
+      <line x1="975" y1="214" x2="1003" y2="214"/>
+      <line x1="1033" y1="214" x2="1061" y2="214"/>
+      <line x1="998" y1="264" x2="1044" y2="261"/>
+    </g>
+
+    <!-- Face 3: green blob -->
+    <g class="face f3">
+      <circle cx="1138" cy="238" r="84" fill="#9BE564"/>
+      <line x1="1100" y1="220" x2="1128" y2="224"/>
+      <line x1="1148" y1="224" x2="1176" y2="220"/>
+      <line x1="1104" y1="233" x2="1126" y2="233"/>
+      <line x1="1150" y1="233" x2="1172" y2="233"/>
+      <line x1="1122" y1="270" x2="1158" y2="268"/>
+    </g>
+
+    <!-- Face 4: the dog, always last -->
+    <g class="face f4">
+      <ellipse cx="1128" cy="300" rx="22" ry="46" fill="#7A4E2D" transform="rotate(20 1128 300)"/>
+      <ellipse cx="1242" cy="300" rx="22" ry="46" fill="#7A4E2D" transform="rotate(-20 1242 300)"/>
+      <ellipse cx="1185" cy="310" rx="66" ry="58" fill="#B5835A"/>
+      <ellipse cx="1185" cy="338" rx="36" ry="24" fill="#EBCFA6"/>
+      <ellipse cx="1185" cy="324" rx="13" ry="9" fill="#1F1F1F"/>
+      <line x1="1150" y1="294" x2="1172" y2="294"/>
+      <line x1="1198" y1="294" x2="1220" y2="294"/>
+    </g>
+  </g>
+
+  <!-- The "?!" after the dog lands -->
+  <g class="huh">
+    <text class="title" x="1206" y="96" font-size="64" fill="#FF5D73" stroke="#1F1F1F" stroke-width="3">?!</text>
+  </g>
+</svg>

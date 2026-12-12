@@ -5,6 +5,7 @@
 | Asset | Made by | License |
 | --- | --- | --- |
 | `public/favicon.svg` (two stacked squinting faces) | Original for Stack-a-Face | Apache-2.0, same as the project |
+| `docs/assets/banner.svg` (animated README banner) | Original for Stack-a-Face | Apache-2.0, same as the project |
 
 Add a row for every image, sticker or sound you contribute. Only original work or CC0 assets are accepted.
 

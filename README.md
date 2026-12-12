@@ -1,6 +1,28 @@
-# Stack-a-Face
+<p align="center">
+  <img src="docs/assets/banner.svg" alt="Stack-a-Face banner: three squinting cartoon blobs and a squinting dog pop in one after another next to the words One face is a reaction. Six faces is a movement." width="100%">
+</p>
 
-**Squish a bunch of faces into one legendary reaction GIF.**
+<h1 align="center">Stack-a-Face</h1>
+
+<p align="center"><strong>One face is a reaction. Six faces is a movement.</strong><br>
+Squish a bunch of faces into one legendary reaction GIF.</p>
+
+<p align="center">
+  <a href="https://github.com/jkelleman/stack-a-face/actions/workflows/ci.yml"><img src="https://github.com/jkelleman/stack-a-face/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
+  <a href="https://github.com/jkelleman/stack-a-face/actions/workflows/deploy.yml"><img src="https://github.com/jkelleman/stack-a-face/actions/workflows/deploy.yml/badge.svg" alt="Deploy status"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache_2.0-blue" alt="License: Apache 2.0"></a>
+  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&amp;logoColor=white" alt="React 19">
+  <img src="https://img.shields.io/badge/TypeScript-ready-3178C6?logo=typescript&amp;logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Vite-8-646CFF?logo=vite&amp;logoColor=white" alt="Vite 8">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/uploads-zero-brightgreen" alt="Uploads: zero">
+  <img src="https://img.shields.io/badge/side--eye-certified-orange" alt="Side-eye: certified">
+  <img src="https://img.shields.io/badge/hat_tricks-enabled-red" alt="Hat tricks: enabled">
+  <img src="https://img.shields.io/badge/whoopee_mode-coming_soon-blueviolet" alt="Whoopee Mode: coming soon">
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-ff69b4" alt="Pull requests welcome"></a>
+</p>
 
 Grab 2 to 6 pics of faces making the same expression (the squint, the side-eye, the jaw drop, the "bro what"), and Stack-a-Face piles them into one animated GIF. Every face makes the reaction louder. The last face is usually the dog.
 
