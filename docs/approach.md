@@ -22,13 +22,15 @@ Tight crops on the eyes and roughly level eye lines make the stack readable at a
 
 ## Making one by hand
 
-1. **Pick one expression.** A squint, slow blink, side-eye or jaw drop.
-2. **Gather 3 to 5 faces.** Mix styles and include one real photo, such as a pet.
-3. **Cut out and crop tight.** Remove backgrounds and crop close to the eyes.
-4. **Layer by importance.** Biggest face left or center, surprise face last at lower right.
-5. **Add simple motion.** Faces pop in one at a time; hold the full stack about 1 second.
-6. **Export.** About 480 px wide, 10 to 15 frames per second, 2 to 4 seconds, under 8 MB.
-7. **Share.** Upload to a GIF service and tag it with the expression.
+1. **Pick one expression.** Choose a single readable reaction: a squint, a slow blink, side-eye or a jaw drop. Judge every source against it.
+2. **Gather 3 to 5 faces.** Mix a well-known face, one in a different art style and one real photo, such as a pet. Use stills or short clips where the expression is clearest. Your own photos are the safest choice for anything you post publicly.
+3. **Cut out and crop tight.** Remove backgrounds with a cutout tool such as [Photopea](https://www.photopea.com/) (free, in the browser), Canva's background remover or Photoshop. Crop close so the eyes fill most of each piece; the eyes carry the joke.
+4. **Layer by importance.** Make the best-known face the biggest and put it left or center. Tuck smaller faces into the gaps, overlapping their edges so they read as a crowd. Keep eye lines roughly level and put the surprise face last, at lower right.
+5. **Add simple motion.** Pick one move: faces popping in one at a time, a slow push-in zoom or a head tilt on the last face. Hold the full stack about 1 second before the loop. Kapwing, Canva and GIPHY's GIF maker can all do this.
+6. **Export.** Aim for about 480 px wide, 10 to 15 frames per second, 2 to 4 seconds long and under 8 MB. Export a GIF, or an MP4 where the platform accepts it, since MP4 files are smaller and sharper.
+7. **Share and reuse.** Upload to GIPHY and tag it with the expression ("suspicious", "side eye") so it shows up in the GIF pickers in Reddit, Slack and iMessage.
+
+The change with the biggest payoff is adding faces one at a time. Watching the faces pile up is the joke.
 
 Stack-a-Face automates steps 3 to 6.
 
@@ -67,9 +69,20 @@ The app talks like the funniest person in the group chat: short, punchy and goof
 
 Stack-a-Face is a static web app. Every step runs in the browser, so there's no server, no account and no image upload.
 
+```mermaid
+flowchart LR
+  subgraph browser["In the browser: no image leaves the device"]
+    direction LR
+    A["<b>Grab faces</b><br/>Pick 2 to 6 pics"] --> B["<b>Face bubbles</b><br/>Crop plus erase brush"]
+    B --> C["<b>Arrange layers</b><br/>Canvas, eye-line guide"]
+    C --> D["<b>Animate</b><br/>Keyframe motion presets"]
+    D --> E["<b>Encode</b><br/>gifenc GIF, WebCodecs MP4"]
+    E --> F["<b>Download or share</b><br/>File plus suggested alt text"]
+  end
+  style F stroke-width:3px
 ```
-Grab faces → Face bubbles → Arrange layers → Animate → Encode → Download
-```
+
+Each face moves through the same six steps. Only the finished file leaves the browser, and only when someone downloads or shares it.
 
 | Layer | Choice | Notes |
 | --- | --- | --- |
@@ -92,6 +105,28 @@ The project is licensed Apache-2.0. The best-known in-browser background-removal
 - No photos of real people in the repo.
 - Templates and presets share layouts and motion only, never images.
 - Features built to target or mock real people aren't accepted (see [CODE_OF_CONDUCT.md](../CODE_OF_CONDUCT.md)).
+
+## Project setup and decisions
+
+**Setup checklist**
+
+- [x] Create the public repo `jkelleman/stack-a-face` with the Apache-2.0 license
+- [x] Add `README.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md` and `CREDITS.md`
+- [x] Save the plan in the repo as `docs/approach.md`
+- [x] Scaffold React, TypeScript and Vite, with linting and GitHub Actions for checks and deploys
+- [x] Add the README banner and badges
+- [ ] Turn on GitHub Pages (Settings → Pages → Source: GitHub Actions), then rerun the deploy
+- [ ] Add a demo GIF to the README, made from original art only
+- [ ] Open starter issues and label the small ones `good first issue`
+
+**Decisions**
+
+| Question | Decision | Why |
+| --- | --- | --- |
+| Name | Stack-a-Face | Covers any expression, and it's fun to say |
+| License | Apache-2.0 | Permissive and contributor-friendly; automatic background removal moves to later because the main library is AGPL-3.0 |
+| Hosting | GitHub Pages, deployed by GitHub Actions | Free, and it lives next to the code |
+| Voice | Funniest person in the group chat, never mean | Keeps it joyful and safe to share |
 
 ## Roadmap
 
