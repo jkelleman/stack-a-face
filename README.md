@@ -26,7 +26,29 @@ Squish a bunch of faces into one legendary reaction GIF.</p>
 
 Grab 2 to 6 pics of faces making the same expression (the squint, the side-eye, the jaw drop, the "bro what"), and Stack-a-Face piles them into one animated GIF. Every face makes the reaction louder. The last face is usually the dog.
 
-> Demo GIF coming soon. It'll be made from original art only, so the repo stays copyright-clean.
+## See it in action
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="docs/assets/demo-side-eye-pile-on.gif" alt="The Side-Eye Pile-On: four cartoon blobs pop in one at a time, all giving side-eye. A dog pops in last, does a head tilt, and every eye snaps to the dog. The dog side-eyes right back and a big ?! appears." width="100%"><br>
+      <strong>The Side-Eye Pile-On</strong><br>
+      Every face makes it louder. The dog makes it personal.
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/assets/demo-hat-trick.gif" alt="Hat trick: three cartoon blobs pop in with their jaws on the floor. When the third one lands, the screen flashes like a goal light, a HAT TRICK! banner slams in, and colorful caps rain down." width="100%"><br>
+      <strong>Hat trick!</strong><br>
+      Land three faces and the app throws its hat in. Lots of hats.
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/assets/demo-slow-zoom-of-doom.gif" alt="Slow Zoom of Doom: five cartoon blobs side-eye a wide-eyed dog in the middle. The view slowly zooms in on the dog, black bars slide in, a sweat drop appears, and the words bro what pop up." width="100%"><br>
+      <strong>Slow Zoom of Doom</strong><br>
+      Full squad, one dog, zero chill.
+    </td>
+  </tr>
+</table>
+
+<sub>All demo art is original and drawn for Stack-a-Face. The Slow Zoom of Doom motion preset is coming in the MVP.</sub>
 
 ## Why it's fun
 
